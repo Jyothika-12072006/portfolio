@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jyothika Ariga | Visual Design Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap');
+        
+        :root { --primary: #6366f1; --secondary: #a855f7; }
+        body { font-family: 'Outfit', sans-serif; background: #020617; color: #f8fafc; overflow-x: hidden; }
+
+        .blob-bg {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background: radial-gradient(circle at 0% 0%, rgba(99, 102, 241, 0.15) 0%, transparent 40%),
+                        radial-gradient(circle at 100% 100%, rgba(168, 85, 247, 0.15) 0%, transparent 40%);
+            z-index: -1;
+        }
+
+        .glass { background: rgba(15, 23, 42, 0.6); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.05); }
+        
+        .card-hover:hover {
+            transform: translateY(-8px) scale(1.02);
+            border-color: var(--primary);
+            box-shadow: 0 20px 40px -15px rgba(99, 102, 241, 0.3);
+        }
+
+        .photo-morph {
+            border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+            animation: morph 8s ease-in-out infinite;
+            background: linear-gradient(45deg, var(--primary), var(--secondary));
+            padding: 5px;
+        }
+
+        @keyframes morph {
+            0% { border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; }
+            50% { border-radius: 30% 60% 70% 40% / 50% 60% 30% 60%; }
+            100% { border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; }
+        }
+
+        .gradient-text { background: linear-gradient(to right, #818cf8, #c084fc); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    </style>
+</head>
+<body>
+    <div class="blob-bg"></div>
+
+    <nav class="fixed w-full z-50 px-6 py-4">
+        <div class="max-w-7xl mx-auto glass rounded-2xl px-8 py-4 flex justify-between items-center">
+            <div class="font-extrabold text-2xl tracking-tight">AJ<span class="text-indigo-500">.</span></div>
+            <div class="hidden md:flex gap-10 text-sm font-semibold text-slate-400">
+                <a href="#about" class="hover:text-white transition">About</a>
+                <a href="#projects" class="hover:text-white transition">Projects</a>
+                <a href="#process" class="hover:text-white transition">Process</a>
+                <a href="#philosophy" class="hover:text-white transition">Thinking</a>
+            </div>
+            <a href="Jyothika_Resume.pdf" download class="bg-indigo-600 hover:bg-indigo-500 px-6 py-2 rounded-full text-sm font-bold transition shadow-lg shadow-indigo-500/20">CV</a>
+        </div>
+    </nav>
+
+    <section class="min-h-screen flex flex-col md:flex-row items-center justify-center px-8 gap-16 pt-20 max-w-7xl mx-auto">
+        <div class="flex-1" data-aos="fade-right">
+            <h1 class="text-6xl md:text-8xl font-black mb-6 leading-none">Design with <br><span class="gradient-text">Purpose.</span></h1>
+            <p class="text-slate-400 text-lg md:text-xl max-w-xl mb-10 leading-relaxed">
+                Computer Science Engineer specializing in Data Engineering for AI. Currently merging technical logic with creative aesthetics to build the next generation of SaaS.
+            </p>
+            <div class="flex gap-5">
+                <a href="#projects" class="bg-white text-black px-10 py-4 rounded-2xl font-bold hover:scale-105 transition">Explore Projects</a>
+                <a href="#contact" class="glass px-10 py-4 rounded-2xl font-bold border-white/10 hover:bg-white/5 transition">Let's Connect</a>
+            </div>
+        </div>
+        <div class="flex-1 flex justify-center" data-aos="zoom-in">
+            <div class="photo-morph w-72 h-72 md:w-96 md:h-96 overflow-hidden shadow-2xl shadow-indigo-500/20">
+                <img src="your-photo.png" alt="Ariga Jyothika" class="w-full h-full object-cover">
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-32 px-8 max-w-7xl mx-auto">
+        <div class="grid md:grid-cols-4 gap-6">
+            <div class="md:col-span-2 glass p-10 rounded-[2.5rem]" data-aos="fade-up">
+                <h3 class="text-3xl font-bold mb-4">The Profile</h3>
+                <p class="text-slate-400 leading-relaxed">
+                    Earning my B.Tech at KL University with a 8.93 CGPA. I’ve spent my 2025 summer cohort interning with TCS and Deloitte, where I translated complex data into visual stories. 
+                </p>
+            </div>
+            <div class="glass p-10 rounded-[2.5rem] flex flex-col justify-center text-center" data-aos="fade-up" data-aos-delay="100">
+                <span class="text-5xl font-black text-indigo-500 mb-2">20+</span>
+                <span class="text-slate-500 font-bold uppercase tracking-tighter">UI Components</span>
+            </div>
+            <div class="glass p-10 rounded-[2.5rem] flex flex-col justify-center text-center" data-aos="fade-up" data-aos-delay="200">
+                <span class="text-5xl font-black text-purple-500 mb-2">8.9</span>
+                <span class="text-slate-500 font-bold uppercase tracking-tighter">CGPA</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-20 px-8 max-w-7xl mx-auto">
+        <h2 class="text-4xl font-black mb-16">Visual <span class="gradient-text">Case Studies</span></h2>
+        <div class="grid md:grid-cols-2 gap-12">
+            <div class="glass rounded-[3rem] overflow-hidden card-hover transition-all duration-500" data-aos="fade-up">
+                <div class="h-80 bg-gradient-to-br from-indigo-900/40 to-black flex items-center justify-center p-12">
+                    <i data-lucide="monitor" class="w-24 h-24 text-indigo-500"></i>
+                </div>
+                <div class="p-10">
+                    <h3 class="text-2xl font-bold mb-4">Login Experience Redesign</h3>
+                    <p class="text-slate-400 mb-6 text-sm">A deep dive into SaaS authentication—balancing security with a welcoming visual aesthetic. Built in Figma.</p>
+                    <a href="https://www.figma.com/proto/boo6l5K31aS3i93LhLQZXb/Untitled?node-id=1-3" target="_blank" class="inline-flex items-center gap-2 text-indigo-400 font-bold hover:gap-4 transition-all underline">View Live Prototype <i data-lucide="arrow-right"></i></a>
+                </div>
+            </div>
+            <div class="glass rounded-[3rem] overflow-hidden card-hover transition-all duration-500" data-aos="fade-up" data-aos-delay="200">
+                <div class="h-80 bg-gradient-to-br from-purple-900/40 to-black flex items-center justify-center p-12">
+                    <i data-lucide="smartphone" class="w-24 h-24 text-purple-500"></i>
+                </div>
+                <div class="p-10">
+                    <h3 class="text-2xl font-bold mb-4">Food Delivery Ecosystem</h3>
+                    <p class="text-slate-400 mb-6 text-sm">Focusing on mobile-first navigation and psychological design cues for checkout conversion.</p>
+                    <a href="https://www.figma.com/proto/vz2aGgPBRxjsDzKTcSGvvX/Untitled?node-id=1-2" target="_blank" class="inline-flex items-center gap-2 text-purple-400 font-bold hover:gap-4 transition-all underline">View Live Prototype <i data-lucide="arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="process" class="py-32 px-8 max-w-5xl mx-auto">
+        <h2 class="text-center text-4xl font-black mb-20 underline decoration-indigo-500 decoration-4 underline-offset-8">The Strategy</h2>
+        <div class="space-y-16">
+            <div class="flex flex-col md:flex-row gap-10 items-center" data-aos="fade-right">
+                <div class="w-20 h-20 rounded-full glass flex items-center justify-center text-3xl font-bold border-indigo-500/40">01</div>
+                <div>
+                    <h4 class="text-2xl font-bold mb-2">Research & Logic</h4>
+                    <p class="text-slate-400 leading-relaxed">I start with the data. My background in analytics allows me to understand user patterns before I draw a single line.</p>
+                </div>
+            </div>
+            <div class="flex flex-col md:flex-row-reverse gap-10 items-center" data-aos="fade-left">
+                <div class="w-20 h-20 rounded-full glass flex items-center justify-center text-3xl font-bold border-purple-500/40">02</div>
+                <div class="text-right">
+                    <h4 class="text-2xl font-bold mb-2">Wireframing Emotions</h4>
+                    <p class="text-slate-400 leading-relaxed">Using Figma to create low-fidelity flows that solve real friction points for the end user.</p>
+                </div>
+            </div>
+            <div class="flex flex-col md:flex-row gap-10 items-center" data-aos="fade-right">
+                <div class="w-20 h-20 rounded-full glass flex items-center justify-center text-3xl font-bold border-indigo-500/40">03</div>
+                <div>
+                    <h4 class="text-2xl font-bold mb-2">Visual Polish</h4>
+                    <p class="text-slate-400 leading-relaxed">Bringing the interface to life with precise typography, balanced white space, and subtle animations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="philosophy" class="py-32 px-8 max-w-7xl mx-auto">
+        <h2 class="text-4xl font-black text-center mb-20">Design <span class="gradient-text">Thinking</span></h2>
+        <div class="grid md:grid-cols-2 gap-8">
+            <div class="glass p-10 rounded-[3rem]" data-aos="fade-right">
+                <h3 class="text-xl font-bold mb-4 flex items-center gap-3"><i data-lucide="eye" class="text-indigo-400"></i> Visual Hierarchy</h3>
+                <p class="text-slate-400 text-sm">In my Figma work, I prioritize the "F-Pattern." By placing primary CTAs in high-contrast indigo, I ensure users find their goal in <2s.</p>
+            </div>
+            <div class="glass p-10 rounded-[3rem]" data-aos="fade-left">
+                <h3 class="text-xl font-bold mb-4 flex items-center gap-3"><i data-lucide="zap" class="text-purple-400"></i> Frictionless UX</h3>
+                <p class="text-slate-400 text-sm">For the Food App, I used sticky components to reduce cart abandonment—a critical lesson in conversion-first design.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-40 px-8 text-center">
+        <h2 class="text-6xl font-black mb-12">Ready to ship <br><span class="gradient-text"></span></h2>
+        <div class="flex flex-col md:flex-row justify-center gap-8 text-xl font-bold">
+            <a href="mailto:2300032961cseh2@gmail.com" class="hover:text-indigo-400 transition underline">2300032961cseh2@gmail.com</a>
+            <span class="text-slate-700 hidden md:block">|</span>
+            <a href="tel:8919540843" class="hover:text-indigo-400 transition underline">+91 89195 40843</a>
+        </div>
+    </section>
+
+    <footer class="py-10 text-center text-slate-600 text-xs border-t border-white/5">
+        Designed by Ariga Jyothika. Built with React principles & passion.
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true, offset: 50 });
+        lucide.createIcons();
+    </script>
+</body>
+</html>
